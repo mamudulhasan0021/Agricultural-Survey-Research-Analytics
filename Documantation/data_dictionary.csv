@@ -1,0 +1,18 @@
+column,data_type,description
+household_id,text,Unique household survey record identifier
+district,text,District
+village,text,Village
+farmer_age,integer,Farmer age in years
+education_years,integer,Years of education
+family_size,integer,Household size
+land_decimal,integer,Land area in decimals
+main_crop,text,Main crop
+salinity_level,text,Salinity category
+irrigation,text,Irrigation used (Yes/No)
+uses_salt_tolerant_variety,text,Salt-tolerant variety use (Yes/No)
+received_training,text,Training received (Yes/No)
+credit_access,text,Credit access (Yes/No)
+yield_kg_per_decimal,decimal,Yield in kg per decimal
+production_cost_bdt,integer,Production cost in BDT
+revenue_bdt,integer,Revenue in BDT
+profit_bdt,integer,Profit in BDT
