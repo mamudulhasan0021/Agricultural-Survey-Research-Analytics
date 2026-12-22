@@ -159,7 +159,7 @@ Detailed documentation includes:
 
 Watch the complete dashboard walkthrough, including interactive slicers and all five dashboard pages.
 
-**Video:** [Watch Dashboard Demonstration](PASTE_YOUR_YOUTUBE_LINK_HERE)
+**Video:** [Watch Dashboard Demonstration](https://youtu.be/Xpyng0Fy6Go)
 
 ---
 
