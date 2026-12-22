@@ -57,7 +57,7 @@ Insights into farmer training, salt-tolerant variety adoption and agricultural p
 ### 5. Crop Profitability & Research Insights
 Comparison of crop-wise revenue, production cost and profitability.
 
-**Dashboard PDF:** [View Dashboard](Dashboard/Farm%201.pdf)
+**Dashboard PDF:** [View Dashboard](Dashboard/PowerBI_Dashboard_Reference.pdf)
 
 ---
 
