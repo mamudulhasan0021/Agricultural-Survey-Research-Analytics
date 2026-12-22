@@ -136,7 +136,7 @@ Agricultural-Survey-Research-Analytics/
 
 The dataset includes farmer demographics, land information, crop details, salinity levels, irrigation, training, production cost, revenue and profit.
 
-**Dataset:** [View CSV Dataset](Dataset/Farm_survey_practice.csv)
+**Dataset:** [View CSV Dataset](Dataset/Agricultural_Survey_Dataset.csv)
 
 ---
 
@@ -151,7 +151,7 @@ Detailed documentation includes:
 - ETL documentation
 - Business insights and recommendations
 
-**Documentation:** [View Project Documentation](Documentation/Agricultural_Survey_Professional_Documentation.pdf)
+**Documentation:** [View Project Documentation](Documantation/Agricultural_Survey_Professional_Documentation.pdf)
 
 ---
 
